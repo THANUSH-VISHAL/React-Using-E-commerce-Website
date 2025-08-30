@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.new-collections{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 50px;
+}
+
+.h h1{
+    padding: 10px;
+    color: #171717;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.h hr{
+    margin-left: 50px;
+    width: 200px;
+    height: 3px;
+    border-radius: 10px;
+    background: #252525;
+}
+
+.collections{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 30px;
+    gap: 30px;
+}
+
